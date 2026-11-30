@@ -1,0 +1,125 @@
+<!doctype html>
+<!--
+  ============================================================
+  DATOS ALISIOS · página de proyectos
+  Cada proyecto es un bloque <article>. Las imágenes se llaman
+  img/proyecto-1.jpg, img/proyecto-2.jpg... (las mismas que usa
+  el carrusel de la página principal).
+  ============================================================
+-->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proyectos · Datos Alisios</title>
+<meta name="description" content="Proyectos de análisis de datos de Datos Alisios con administraciones públicas, organizaciones internacionales y empresas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="salto" href="#contenido">Saltar al contenido</a>
+
+<header class="contenedor cabecera">
+  <a class="logo" href="index.html" aria-label="datosalisios, inicio">
+    <span class="logo-texto">datos<b>alisios</b></span>
+  </a>
+  <nav class="menu" aria-label="Principal">
+    <a href="index.html#servicios">Servicios</a>
+    <a href="proyectos.html">Proyectos</a>
+    <a href="index.html#nosotros">Nosotros</a>
+    <a class="boton boton-menu" href="index.html#contacto">Contactar</a>
+  </nav>
+</header>
+
+<main id="contenido" class="contenedor pagina-proyectos">
+  <div class="seccion-cabecera cabecera-proyectos">
+    <div class="trazo"></div>
+    <h1>Proyectos</h1>
+    <p>Una selección de trabajos con administraciones públicas, organizaciones internacionales y empresas.</p>
+  </div>
+  <div class="lista-proyectos">
+
+    <!-- Proyecto 1 -->
+    <article class="proyecto-ficha" id="proyecto-1">
+      <div class="img"><span class="img-vacia">01</span><img src="img/proyecto-1.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+      <div class="proyecto-ficha-texto">
+        <div class="tipo">Administración pública</div>
+        <h2>Sistema de alerta temprana de emergencias migratorias</h2>
+        <p>Diseño e implementación de un sistema basado en modelos estadísticos multivariantes para anticipar emergencias migratorias.</p>
+        <div class="herramientas">R · Modelos multivariantes</div>
+      </div>
+    </article>
+
+    <!-- Proyecto 2 -->
+    <article class="proyecto-ficha" id="proyecto-2">
+      <div class="img"><span class="img-vacia">02</span><img src="img/proyecto-2.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+      <div class="proyecto-ficha-texto">
+        <div class="tipo">Administración pública</div>
+        <h2>Informes e indicadores para la dirección del sistema de acogida</h2>
+        <p>Análisis estadístico e informes periódicos para apoyar las decisiones del personal directivo en atención humanitaria y acogida de protección internacional.</p>
+        <div class="herramientas">R · ggplot2 · Mapas</div>
+      </div>
+    </article>
+
+    <!-- Proyecto 3 -->
+    <article class="proyecto-ficha" id="proyecto-3">
+      <div class="img"><span class="img-vacia">03</span><img src="img/proyecto-3.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+      <div class="proyecto-ficha-texto">
+        <div class="tipo">Organismo internacional</div>
+        <h2>Cuadros de mando y encuestas digitales para operaciones de asilo</h2>
+        <p>Paneles para seguir indicadores operativos y estratégicos, con encuestas de recogida digital y flujos de trabajo automatizados.</p>
+        <div class="herramientas">Power BI · KoboToolbox · Power Automate</div>
+      </div>
+    </article>
+
+    <!-- Proyecto 4 -->
+    <article class="proyecto-ficha" id="proyecto-4">
+      <div class="img"><span class="img-vacia">04</span><img src="img/proyecto-4.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+      <div class="proyecto-ficha-texto">
+        <div class="tipo">Organización internacional</div>
+        <h2>Base de datos y cartografía del contexto de seguridad en Níger</h2>
+        <p>Control de calidad de una base de datos interna y producción de mapas y análisis para que las ONG comprendan su entorno de trabajo.</p>
+        <div class="herramientas">SQL · Power BI · ArcGIS · QGIS</div>
+      </div>
+    </article>
+
+    <!-- Proyecto 5 -->
+    <article class="proyecto-ficha" id="proyecto-5">
+      <div class="img"><span class="img-vacia">05</span><img src="img/proyecto-5.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+      <div class="proyecto-ficha-texto">
+        <div class="tipo">Tercer sector</div>
+        <h2>Análisis de captación y fidelización de donantes</h2>
+        <p>Integración y análisis de datos para mejorar la selección de perfiles, la reactivación y la retención de donantes de una ONG.</p>
+        <div class="herramientas">R · Power BI · Excel</div>
+      </div>
+    </article>
+
+    <!-- Proyecto 6 -->
+    <article class="proyecto-ficha" id="proyecto-6">
+      <div class="img"><span class="img-vacia">06</span><img src="img/proyecto-6.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+      <div class="proyecto-ficha-texto">
+        <div class="tipo">Empresa</div>
+        <h2>Modelos de datos y paneles de marketing</h2>
+        <p>Modelos de datos en SQL y cuadros de mando que reúnen Google Ads, Google Analytics y otras plataformas para medir el rendimiento de marketing.</p>
+        <div class="herramientas">SQL · Power BI · DAX</div>
+      </div>
+    </article>
+  </div>
+  <p class="ver-todos"><a href="index.html#proyectos">← Volver a la web</a></p>
+</main>
+
+<footer class="contenedor pie">
+  <div>© 2026 Datos Alisios · datosalisios.com</div>
+  <nav aria-label="Información legal">
+    <a href="aviso-legal.html">Aviso legal</a>
+    <a href="privacidad.html">Política de privacidad</a>
+  </nav>
+</footer>
+
+</body>
+</html>

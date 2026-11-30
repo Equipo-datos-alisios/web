@@ -94,7 +94,7 @@
 
 <!-- ===== EDITAR AQUÍ: PROYECTOS ===== -->
 <!-- Antes de publicar, confirme con cada cliente qué proyectos se pueden mostrar y con qué nombre. -->
-<section id="proyectos" class="contenedor seccion">
+<section id="proyectos" class="contenedor seccion seccion-ancha">
   <div class="seccion-marco">
     <div class="seccion-cabecera">
       <div class="trazo"></div>
@@ -102,46 +102,56 @@
       <p>Una selección de trabajos con administraciones públicas, organizaciones internacionales y empresas.</p>
     </div>
     <div class="seccion-cuerpo">
+      <div class="carrusel">
+        <div class="carrusel-pista" id="pista-proyectos" tabindex="0" aria-label="Proyectos: desplace con las flechas o arrastre">
+        <!-- Proyecto 1. Imagen: guarde img/proyecto-1.jpg junto a index.html. Si aún no existe, se ve un cuadro de color. -->
+        <a class="tarjeta" href="proyectos.html#proyecto-1">
+          <div class="img"><span class="img-vacia">01</span><img src="img/proyecto-1.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+          <div class="tipo">Administración pública</div>
+          <h3>Sistema de alerta temprana de emergencias migratorias</h3>
+        </a>
 
-      <!-- Proyecto 1 (copie desde aquí...) -->
-      <article class="proyecto">
-        <div class="tipo">Administración pública</div>
-        <h3>Sistema de alerta temprana de emergencias migratorias</h3>
-        <p>Diseño e implementación de un sistema basado en modelos estadísticos multivariantes para anticipar emergencias migratorias.</p>
-        <div class="herramientas">R · Modelos multivariantes</div>
-      </article>
-      <!-- ...hasta aquí) -->
+        <!-- Proyecto 2. Imagen: guarde img/proyecto-2.jpg junto a index.html. Si aún no existe, se ve un cuadro de color. -->
+        <a class="tarjeta" href="proyectos.html#proyecto-2">
+          <div class="img"><span class="img-vacia">02</span><img src="img/proyecto-2.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+          <div class="tipo">Administración pública</div>
+          <h3>Informes e indicadores para la dirección del sistema de acogida</h3>
+        </a>
 
-      <article class="proyecto">
-        <div class="tipo">Administración pública</div>
-        <h3>Informes e indicadores para la dirección del sistema de acogida</h3>
-        <p>Análisis estadístico e informes periódicos para apoyar las decisiones del personal directivo en atención humanitaria y acogida de protección internacional.</p>
-        <div class="herramientas">R · ggplot2 · Mapas</div>
-      </article>
-      <article class="proyecto">
-        <div class="tipo">Organismo internacional</div>
-        <h3>Cuadros de mando y encuestas digitales para operaciones de asilo</h3>
-        <p>Paneles para seguir indicadores operativos y estratégicos, con encuestas de recogida digital y flujos de trabajo automatizados.</p>
-        <div class="herramientas">Power BI · KoboToolbox · Power Automate</div>
-      </article>
-      <article class="proyecto">
-        <div class="tipo">Organización internacional</div>
-        <h3>Base de datos y cartografía del contexto de seguridad en Níger</h3>
-        <p>Control de calidad de una base de datos interna y producción de mapas y análisis para que las ONG comprendan su entorno de trabajo.</p>
-        <div class="herramientas">SQL · Power BI · ArcGIS · QGIS</div>
-      </article>
-      <article class="proyecto">
-        <div class="tipo">Tercer sector</div>
-        <h3>Análisis de captación y fidelización de donantes</h3>
-        <p>Integración y análisis de datos para mejorar la selección de perfiles, la reactivación y la retención de donantes de una ONG.</p>
-        <div class="herramientas">R · Power BI · Excel</div>
-      </article>
-      <article class="proyecto">
-        <div class="tipo">Empresa</div>
-        <h3>Modelos de datos y paneles de marketing</h3>
-        <p>Modelos de datos en SQL y cuadros de mando que reúnen Google Ads, Google Analytics y otras plataformas para medir el rendimiento de marketing.</p>
-        <div class="herramientas">SQL · Power BI · DAX</div>
-      </article>
+        <!-- Proyecto 3. Imagen: guarde img/proyecto-3.jpg junto a index.html. Si aún no existe, se ve un cuadro de color. -->
+        <a class="tarjeta" href="proyectos.html#proyecto-3">
+          <div class="img"><span class="img-vacia">03</span><img src="img/proyecto-3.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+          <div class="tipo">Organismo internacional</div>
+          <h3>Cuadros de mando y encuestas digitales para operaciones de asilo</h3>
+        </a>
+
+        <!-- Proyecto 4. Imagen: guarde img/proyecto-4.jpg junto a index.html. Si aún no existe, se ve un cuadro de color. -->
+        <a class="tarjeta" href="proyectos.html#proyecto-4">
+          <div class="img"><span class="img-vacia">04</span><img src="img/proyecto-4.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+          <div class="tipo">Organización internacional</div>
+          <h3>Base de datos y cartografía del contexto de seguridad en Níger</h3>
+        </a>
+
+        <!-- Proyecto 5. Imagen: guarde img/proyecto-5.jpg junto a index.html. Si aún no existe, se ve un cuadro de color. -->
+        <a class="tarjeta" href="proyectos.html#proyecto-5">
+          <div class="img"><span class="img-vacia">05</span><img src="img/proyecto-5.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+          <div class="tipo">Tercer sector</div>
+          <h3>Análisis de captación y fidelización de donantes</h3>
+        </a>
+
+        <!-- Proyecto 6. Imagen: guarde img/proyecto-6.jpg junto a index.html. Si aún no existe, se ve un cuadro de color. -->
+        <a class="tarjeta" href="proyectos.html#proyecto-6">
+          <div class="img"><span class="img-vacia">06</span><img src="img/proyecto-6.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+          <div class="tipo">Empresa</div>
+          <h3>Modelos de datos y paneles de marketing</h3>
+        </a>
+      </div>
+        <div class="carrusel-flechas" hidden>
+          <button type="button" class="flecha" data-dir="-1" aria-label="Proyectos anteriores"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <button type="button" class="flecha" data-dir="1" aria-label="Proyectos siguientes"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        </div>
+      </div>
+      <p class="ver-todos"><a href="proyectos.html">Ver todos los proyectos</a></p>
     </div>
   </div>
 </section>
@@ -248,6 +258,29 @@
     <a href="privacidad.html">Política de privacidad</a>
   </nav>
 </footer>
+
+<script>
+(function () {
+  var pista = document.getElementById('pista-proyectos');
+  if (!pista) return;
+  var flechas = pista.parentNode.querySelector('.carrusel-flechas');
+  var botones = flechas.querySelectorAll('.flecha');
+  flechas.hidden = false;
+  function paso() { var t = pista.querySelector('.tarjeta'); return t ? t.offsetWidth + 20 : 300; }
+  function estado() {
+    botones[0].classList.toggle('inactiva', pista.scrollLeft < 4);
+    botones[1].classList.toggle('inactiva', pista.scrollLeft + pista.clientWidth >= pista.scrollWidth - 4);
+  }
+  botones.forEach(function (b) {
+    b.addEventListener('click', function () {
+      pista.scrollBy({ left: paso() * Number(b.dataset.dir), behavior: 'smooth' });
+    });
+  });
+  pista.addEventListener('scroll', estado, { passive: true });
+  window.addEventListener('resize', estado);
+  estado();
+})();
+</script>
 
 </body>
 </html>

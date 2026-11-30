@@ -60,6 +60,17 @@ Los colores y la letra están en las primeras líneas de `styles.css`, en el blo
 
 Paleta actual: azul atlántico `#1F3A5F`, verde azulado `#2E8B8B`, arena `#C9A66B` y bruma `#CFE8E8`. Letra: Inter.
 
+## 3 ter. Poner las imágenes de los proyectos
+
+La sección «Proyectos» de la página principal es una fila de imágenes con flechas. Cada imagen enlaza con su proyecto en la página `proyectos.html`.
+
+1. Prepare una imagen por proyecto (JPG o PNG, mejor horizontal, de unos 1200 × 900 píxeles y menos de 300 KB).
+2. Llámela `proyecto-1.jpg`, `proyecto-2.jpg`... según el orden en que aparecen los proyectos.
+3. En GitHub, dentro del repositorio, pulse **Add file → Create new file**, escriba `img/` en el nombre (se crea la carpeta) y súbalas con **Add file → Upload files** a esa carpeta `img`.
+4. Mientras una imagen no exista, se ve un cuadro de color con el número del proyecto.
+
+Si la imagen es un PNG, cambie `.jpg` por `.png` en `index.html` y en `proyectos.html` (busque `img/proyecto-`).
+
 ## 4. Antes de dar la web por terminada
 
 - Confirmar con cada cliente qué proyectos se pueden mostrar y con qué nombre.
