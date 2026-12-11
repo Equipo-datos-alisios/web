@@ -115,13 +115,6 @@
           <h3>Cuadro de mando de la Encuesta de Condiciones de Vida</h3>
         </a>
 
-        <!-- Proyecto 2. Imagen: guarde img/proyecto-2.jpg junto a index.html. Si aún no existe, se ve un cuadro de color. -->
-        <a class="tarjeta" href="proyectos.html#proyecto-2">
-          <div class="img"><span class="img-vacia">02</span><img src="img/proyecto-2.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
-          <div class="tipo">ONG · Prototipo</div>
-          <h3>SAR Med: información compartida casi en tiempo real entre ONG de rescate</h3>
-        </a>
-
         <!-- Proyecto 3. Imagen: guarde img/proyecto-3.png junto a index.html. Si aún no existe, se ve un cuadro de color. -->
         <a class="tarjeta" href="proyectos.html#proyecto-3">
           <div class="img"><span class="img-vacia">03</span><img src="img/proyecto-3.png" alt="" loading="lazy" onerror="this.remove()"></div>
@@ -129,25 +122,11 @@
           <h3>Evolución de grupo armado en el Sahel</h3>
         </a>
 
-        <!-- Proyecto 4. Imagen: guarde img/proyecto-4.jpg junto a index.html. Si aún no existe, se ve un cuadro de color. -->
-        <a class="tarjeta" href="proyectos.html#proyecto-4">
-          <div class="img"><span class="img-vacia">04</span><img src="img/proyecto-4.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
-          <div class="tipo">Organización internacional</div>
-          <h3>Base de datos y cartografía del contexto de seguridad en Níger</h3>
-        </a>
-
-        <!-- Proyecto 5. Imagen: guarde img/proyecto-5.jpg junto a index.html. Si aún no existe, se ve un cuadro de color. -->
-        <a class="tarjeta" href="proyectos.html#proyecto-5">
-          <div class="img"><span class="img-vacia">05</span><img src="img/proyecto-5.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
-          <div class="tipo">Tercer sector</div>
-          <h3>Análisis de captación y fidelización de donantes</h3>
-        </a>
-
-        <!-- Proyecto 6. Imagen: guarde img/proyecto-6.jpg junto a index.html. Si aún no existe, se ve un cuadro de color. -->
-        <a class="tarjeta" href="proyectos.html#proyecto-6">
-          <div class="img"><span class="img-vacia">06</span><img src="img/proyecto-6.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
-          <div class="tipo">Empresa</div>
-          <h3>Modelos de datos y paneles de marketing</h3>
+        <!-- Proyecto 2. Imagen: guarde img/proyecto-2.jpg junto a index.html. Si aún no existe, se ve un cuadro de color. -->
+        <a class="tarjeta" href="proyectos.html#proyecto-2">
+          <div class="img"><span class="img-vacia">02</span><img src="img/proyecto-2.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+          <div class="tipo">ONG · Prototipo</div>
+          <h3>SAR Med: información compartida casi en tiempo real entre ONG de rescate</h3>
         </a>
       </div>
         <div class="carrusel-flechas" hidden>
@@ -272,6 +251,7 @@
   flechas.hidden = false;
   function paso() { var t = pista.querySelector('.tarjeta'); return t ? t.offsetWidth + 20 : 300; }
   function estado() {
+    flechas.hidden = pista.scrollWidth <= pista.clientWidth + 4;
     botones[0].classList.toggle('inactiva', pista.scrollLeft < 4);
     botones[1].classList.toggle('inactiva', pista.scrollLeft + pista.clientWidth >= pista.scrollWidth - 4);
   }
