@@ -3,8 +3,8 @@
   ============================================================
   DATOS ALISIOS · página de proyectos
   Cada proyecto es un bloque <article>. Las imágenes se llaman
-  img/proyecto-1.jpg, img/proyecto-2.png... (las mismas que usa
-  el carrusel de la página principal).
+  img/proyecto-2.jpg, img/proyecto-3.png... (el proyecto 1 lleva dos:
+  proyecto-1a.jpg y proyecto-1b.jpg). El carrusel usa las miniaturas img/mini-N.jpg.
   ============================================================
 -->
 <html lang="es">
@@ -46,7 +46,29 @@
 
     <!-- Proyecto 1 -->
     <article class="proyecto-ficha" id="proyecto-1">
-      <div class="img"><span class="img-vacia">01</span><img src="img/proyecto-1.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+      <div class="imgs">
+        <figure>
+          <div class="img"><span class="img-vacia">01</span><img src="img/proyecto-1a.jpg" alt="Mapa del tiempo de viaje en coche al centro de salud público más cercano en Canarias" loading="lazy" onerror="this.remove()"></div>
+          <figcaption>Tiempo hasta el centro de salud público más cercano</figcaption>
+        </figure>
+        <figure>
+          <div class="img"><img src="img/proyecto-1b.jpg" alt="Mapa del tiempo de viaje en coche al hospital público más cercano en Canarias" loading="lazy" onerror="this.remove()"></div>
+          <figcaption>Tiempo hasta el hospital público más cercano</figcaption>
+        </figure>
+      </div>
+      <div class="proyecto-ficha-texto">
+        <div class="tipo">Salud pública</div>
+        <h2>Acceso a servicios sanitarios públicos en Canarias</h2>
+        <div class="descripcion">
+          <p>Mapas del tiempo teórico en coche hasta el hospital y el centro de salud públicos más cercanos en las siete islas. Los centros de salud dejan a menos de 20 minutos la mayor parte de la costa habitada; los hospitales, concentrados en pocos puntos, dejan a más de 45 minutos el interior de Gran Canaria, el sur de Fuerteventura, el norte de La Palma y buena parte de La Gomera. Cálculo por isla sobre OpenStreetMap, con 13 hospitales y 103 centros de salud; son tiempos teóricos, sin tráfico ni transporte público.</p>
+        </div>
+        <div class="herramientas"></div>
+      </div>
+    </article>
+
+    <!-- Proyecto 2 -->
+    <article class="proyecto-ficha" id="proyecto-2">
+      <div class="img"><span class="img-vacia">02</span><img src="img/proyecto-2.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
       <div class="proyecto-ficha-texto">
         <div class="tipo">Estadística oficial</div>
         <h2>Cuadro de mando de la Encuesta de Condiciones de Vida</h2>
@@ -60,9 +82,9 @@
       </div>
     </article>
 
-    <!-- Proyecto 2 -->
-    <article class="proyecto-ficha" id="proyecto-2">
-      <div class="img"><span class="img-vacia">02</span><img src="img/proyecto-2.png" alt="" loading="lazy" onerror="this.remove()"></div>
+    <!-- Proyecto 3 -->
+    <article class="proyecto-ficha" id="proyecto-3">
+      <div class="img"><span class="img-vacia">03</span><img src="img/proyecto-3.png" alt="" loading="lazy" onerror="this.remove()"></div>
       <div class="proyecto-ficha-texto">
         <div class="tipo">ONG Humanitaria</div>
         <h2>Evolución de grupo armado en el Sahel</h2>
@@ -73,9 +95,9 @@
       </div>
     </article>
 
-    <!-- Proyecto 3 -->
-    <article class="proyecto-ficha" id="proyecto-3">
-      <div class="img"><span class="img-vacia">03</span><img src="img/proyecto-3.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+    <!-- Proyecto 4 -->
+    <article class="proyecto-ficha" id="proyecto-4">
+      <div class="img"><span class="img-vacia">04</span><img src="img/proyecto-4.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
       <div class="proyecto-ficha-texto">
         <div class="tipo">ONG · Prototipo</div>
         <h2>SAR Med: información compartida casi en tiempo real entre ONG de rescate</h2>

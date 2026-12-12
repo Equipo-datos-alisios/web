@@ -161,6 +161,9 @@ section[id] { scroll-margin-top: 16px; }
 .proyecto-ficha .img { aspect-ratio: auto; min-height: 220px; background: var(--tint); }
 .proyecto-ficha .img-vacia { position: absolute; }
 .proyecto-ficha .img img { position: relative; width: 100%; height: auto; object-fit: contain; display: block; }
+.proyecto-ficha .imgs { display: flex; flex-direction: column; gap: 18px; }
+.proyecto-ficha figure { margin: 0; }
+.proyecto-ficha figcaption { font-size: 13px; color: var(--muted); margin-top: 6px; }
 .proyecto-ficha:target .img { box-shadow: 0 0 0 3px var(--teal); }
 .proyecto-ficha-texto { display: flex; flex-direction: column; gap: 10px; }
 .proyecto-ficha .tipo { font-size: 14px; font-weight: 600; color: var(--teal-text); }
