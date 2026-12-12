@@ -1,0 +1,277 @@
+<!doctype html>
+<!--
+  ============================================================
+  DATOS ALISIOS · página principal
+  CÓMO EDITAR LOS TEXTOS
+  - Cambie solo lo que está ENTRE etiquetas, por ejemplo:
+        <h3>Informes y diagnósticos</h3>
+    Puede cambiar "Informes y diagnósticos", pero no borre < ni >.
+  - Cada sección empieza con un comentario "EDITAR AQUÍ".
+  - Para añadir un servicio, proyecto o persona: copie un bloque
+    completo (de su <div> o <article> de apertura a su cierre)
+    y péguelo debajo.
+  ============================================================
+-->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datos Alisios · Análisis de datos</title>
+<meta name="description" content="Análisis de datos, indicadores, cuadros de mando y mapas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="salto" href="#contenido">Saltar al contenido</a>
+
+<header class="contenedor cabecera">
+  <a class="logo" href="#inicio" aria-label="datosalisios, inicio">
+    <span class="logo-texto">datos<b>alisios</b></span>
+  </a>
+  <nav class="menu" aria-label="Principal">
+    <a href="#servicios">Servicios</a>
+    <a href="#proyectos">Proyectos</a>
+    <a href="#nosotros">Nosotros</a>
+    <a class="boton boton-menu" href="#contacto">Contactar</a>
+  </nav>
+</header>
+
+<main id="contenido">
+
+<!-- ===== EDITAR AQUÍ: PORTADA ===== -->
+<section id="inicio" class="contenedor portada">
+  <div class="portada-texto">
+    <h1>Análisis de datos y creación de herramientas.</h1>
+    <p class="intro">Informes, indicadores, cuadros de mando, mapas y creación y tratamiento de encuestas a partir de los datos de su organización o de fuentes públicas.</p>
+    <div class="acciones">
+      <a class="boton" href="#contacto">Contactar</a>
+      <a href="#servicios">Ver servicios</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== EDITAR AQUÍ: SERVICIOS ===== -->
+<section id="servicios" class="contenedor seccion">
+  <div class="seccion-marco">
+    <div class="seccion-cabecera">
+      <div class="trazo"></div>
+      <h2>Servicios</h2>
+      <p>Mejoramos la calidad del dato para construir herramientas que ayuden a la toma de decisiones.</p>
+    </div>
+    <div class="seccion-cuerpo">
+
+      <!-- Servicio 1 (copie desde aquí...) -->
+      <div class="fila">
+        <div class="fila-titulo"><span class="fila-num">01</span><h3>Informes y diagnósticos</h3></div>
+        <p>Analizamos sus datos (de servicio, municipio…) para entender de dónde parten: estudios, diagnósticos e informes, con datos propios o fuentes públicas.</p>
+      </div>
+      <!-- ...hasta aquí) -->
+
+      <div class="fila">
+        <div class="fila-titulo"><span class="fila-num">03</span><h3>Indicadores y seguimiento</h3></div>
+        <p>Definimos indicadores y los calculamos de forma periódica para seguir un plan, un programa o una subvención, y facilitar su evaluación y justificación.</p>
+      </div>
+      <div class="fila">
+        <div class="fila-titulo"><span class="fila-num">02</span><h3>Cuadros de mando</h3></div>
+        <p>Creamos paneles interactivos que se actualizan solos, para que cualquier responsable vea cómo va un servicio o un proyecto.</p>
+      </div>
+      <div class="fila">
+        <div class="fila-titulo"><span class="fila-num">04</span><h3>Mapas</h3></div>
+        <p>Cartografiamos población, recursos, servicios o riesgos de cualquier territorio. Lo que en una tabla pasa desapercibido, en un mapa salta a la vista.</p>
+      </div>
+      <div class="fila">
+        <div class="fila-titulo"><span class="fila-num">05</span><h3>Orden y automatización</h3></div>
+        <p>Convertimos archivos dispersos en procesos que se actualizan sin trabajo manual, y formamos a su equipo para mantenerlos.</p>
+      </div>
+      <div class="fila">
+        <div class="fila-titulo"><span class="fila-num">06</span><h3>Encuestas y recogida de datos</h3></div>
+        <p>Diseñamos cuestionarios, y convertimos las respuestas en informes, gráficos y conclusiones accionables.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== EDITAR AQUÍ: PROYECTOS ===== -->
+<!-- Antes de publicar, confirme con cada cliente qué proyectos se pueden mostrar y con qué nombre. -->
+<section id="proyectos" class="contenedor seccion seccion-ancha">
+  <div class="seccion-marco">
+    <div class="seccion-cabecera">
+      <div class="trazo"></div>
+      <h2>Proyectos</h2>
+      <p>Una selección de trabajos con administraciones públicas, organizaciones internacionales y empresas.</p>
+    </div>
+    <div class="seccion-cuerpo">
+      <div class="carrusel">
+        <div class="carrusel-pista" id="pista-proyectos" tabindex="0" aria-label="Proyectos: desplace con las flechas o arrastre">
+        <!-- Proyecto 1. Imagen: guarde img/mini-1.jpg junto a index.html. Si aún no existe, se ve un cuadro de color. -->
+        <a class="tarjeta" href="proyectos.html#proyecto-1">
+          <div class="img"><span class="img-vacia">01</span><img src="img/mini-1.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+          <div class="tipo">Salud pública</div>
+          <h3>Acceso a servicios sanitarios públicos en Canarias</h3>
+        </a>
+
+        <!-- Proyecto 2. Imagen: guarde img/mini-2.jpg junto a index.html. Si aún no existe, se ve un cuadro de color. -->
+        <a class="tarjeta" href="proyectos.html#proyecto-2">
+          <div class="img"><span class="img-vacia">02</span><img src="img/mini-2.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+          <div class="tipo">Estadística oficial</div>
+          <h3>Cuadro de mando de la Encuesta de Condiciones de Vida</h3>
+        </a>
+
+        <!-- Proyecto 3. Imagen: guarde img/mini-3.jpg junto a index.html. Si aún no existe, se ve un cuadro de color. -->
+        <a class="tarjeta" href="proyectos.html#proyecto-3">
+          <div class="img"><span class="img-vacia">03</span><img src="img/mini-3.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+          <div class="tipo">ONG Humanitaria</div>
+          <h3>Evolución de grupo armado en el Sahel</h3>
+        </a>
+
+        <!-- Proyecto 4. Imagen: guarde img/mini-4.jpg junto a index.html. Si aún no existe, se ve un cuadro de color. -->
+        <a class="tarjeta" href="proyectos.html#proyecto-4">
+          <div class="img"><span class="img-vacia">04</span><img src="img/mini-4.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+          <div class="tipo">ONG · Prototipo</div>
+          <h3>SAR Med: información compartida casi en tiempo real entre ONG de rescate</h3>
+        </a>
+      </div>
+        <div class="carrusel-flechas" hidden>
+          <button type="button" class="flecha" data-dir="-1" aria-label="Proyectos anteriores"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <button type="button" class="flecha" data-dir="1" aria-label="Proyectos siguientes"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        </div>
+      </div>
+      <p class="ver-todos"><a href="proyectos.html">Ver todos los proyectos</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== EDITAR AQUÍ: NOSOTROS ===== -->
+<section id="nosotros" class="contenedor seccion">
+  <div class="nosotros-marco">
+    <div class="nosotros-apertura">
+      <div class="seccion-grid">
+        <div class="seccion-cabecera">
+          <div class="trazo"></div>
+          <h2>Nosotros</h2>
+        </div>
+        <p class="lema-nosotros">Somos dos analistas de datos y gestión de la información con experiencia en administración pública, organizaciones internacionales, ONGs y empresas.<br>Hemos desarrollado nuestra carrera preparando informes para equipos directivos, haciendo análisis estadísticos, o desarrollando cuadros de mando y cartografía.</p>
+      </div>
+
+      <div class="tres">
+        <div>
+          <strong>Administración pública</strong>
+          <p>Trabajamos con la Administración General del Estado en informes para direcciones generales, seguimiento de indicadores y análisis estadístico.</p>
+        </div>
+        <div>
+          <strong>Organizaciones internacionales</strong>
+          <p>Experiencia con la Agencia de Asilo de la Unión Europea, ONG humanitarias desarrollando herramientas de análisis y seguimiento de indicadores a través de cuadros de mando y cartografía.</p>
+        </div>
+      </div>
+
+      <div class="personas">
+        <!-- Persona 1. Para poner una foto: sustituya el bloque <div class="foto"> por
+             <div class="foto"><img src="adrian.jpg" alt="Adrián Benítez Masip"></div>
+             y suba adrian.jpg a la misma carpeta que index.html. -->
+        <article class="persona">
+          <div class="foto"><img src="img/adrian.jpeg" alt="Adrián Benítez Masip" loading="lazy"></div>
+          <div class="persona-texto">
+            <h3>Adrián Benítez Masip</h3>
+            <a class="linkedin" href="https://www.linkedin.com/in/adrian-benitez-masip/" target="_blank" rel="noopener" aria-label="LinkedIn de Adrián Benítez Masip"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.95v5.66H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a>
+            <div class="cargo">Analista de datos · Gestión de información</div>
+            <p>Más de 10 años analizando datos en entornos internacionales y humanitarios. Ha trabajado para la Agencia de Asilo de la UE y el Ministerio de Inclusión, Seguridad Social y Migraciones, Aldeas Infantiles o INSO. Formación en estadística, dirección de empresas y cooperación internacional, cursada en España y Bélgica.</p>
+            <div class="herramientas">R · SQL · Power BI / Tableau · QGIS / ArcGIS · Español, francés e inglés</div>
+          </div>
+        </article>
+        <article class="persona">
+          <div class="foto" aria-hidden="true"><span class="iniciales">DT</span><span class="aviso">[foto]</span></div>
+          <div class="persona-texto">
+            <h3>Daniel Tosco Hernández</h3>
+            <a class="linkedin" href="https://www.linkedin.com/in/dtosco/" target="_blank" rel="noopener" aria-label="LinkedIn de Daniel Tosco Hernández"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.95v5.66H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a>
+            <div class="cargo">Estadístico · Analista de datos</div>
+            <p>Canario, con más de 4 años de experiencia analizando datos para la Administración pública y organismos europeos. Ha trabajado para la Secretaría de Estado de Migraciones, en apoyo a puestos de responsabilidad, y actualmente es experto externo de la Agencia de Asilo de la UE. Formación de posgrado en metodología cuantitativa, centrada en técnicas estadísticas y diseño de investigación.</p>
+            <div class="herramientas">R/Python · Power BI · KoboToolbox · Power Automate · SPSS</div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== EDITAR AQUÍ: CONTACTO ===== -->
+<section id="contacto" class="contenedor seccion">
+  <div class="contacto">
+    <div class="contacto-texto">
+      <h2>Contacte con nosotros</h2>
+      <p>Cuéntenos qué plan, subvención o servicio quieren medir y vemos cómo ayudar.</p>
+      <p class="correo">También puede escribirnos a <a href="mailto:equipo@datosalisios.com">equipo@datosalisios.com</a>.</p>
+    </div>
+
+    <!-- El formulario usa Web3Forms (gratuito). La clave de abajo (access_key) es la de
+         equipo@datosalisios.com; no es secreta. Si hay que cambiarla, ver LEEME.md. -->
+    <form class="formulario" action="https://api.web3forms.com/submit" method="POST">
+      <input type="hidden" name="access_key" value="d98c42cf-d791-4769-84b1-1d32c5136b4d">
+      <input type="hidden" name="subject" value="Nuevo mensaje desde datosalisios.com">
+      <input type="hidden" name="from_name" value="Web Datos Alisios">
+      <input type="checkbox" name="botcheck" class="trampa" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="campo">
+        <label for="nombre">Nombre</label>
+        <input id="nombre" name="nombre" type="text" autocomplete="name" required>
+      </div>
+      <div class="campo">
+        <label for="correo">Correo electrónico</label>
+        <input id="correo" name="email" type="email" autocomplete="email" required>
+      </div>
+      <div class="campo">
+        <label for="organizacion">Organización</label>
+        <input id="organizacion" name="organizacion" type="text" autocomplete="organization">
+      </div>
+      <div class="campo">
+        <label for="mensaje">Mensaje</label>
+        <textarea id="mensaje" name="message" rows="5" required></textarea>
+      </div>
+      <div class="consentimiento">
+        <input id="acepto" name="acepto_privacidad" type="checkbox" value="si" required>
+        <label for="acepto">He leído y acepto la <a href="privacidad.html">política de privacidad</a>.</label>
+      </div>
+      <button class="boton" type="submit">Enviar mensaje</button>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="contenedor pie">
+  <div>© 2026 Datos Alisios · datosalisios.com</div>
+  <nav aria-label="Información legal">
+    <a href="aviso-legal.html">Aviso legal</a>
+    <a href="privacidad.html">Política de privacidad</a>
+  </nav>
+</footer>
+
+<script>
+(function () {
+  var pista = document.getElementById('pista-proyectos');
+  if (!pista) return;
+  var flechas = pista.parentNode.querySelector('.carrusel-flechas');
+  var botones = flechas.querySelectorAll('.flecha');
+  flechas.hidden = false;
+  function paso() { var t = pista.querySelector('.tarjeta'); return t ? t.offsetWidth + 20 : 300; }
+  function estado() {
+    flechas.hidden = pista.scrollWidth <= pista.clientWidth + 4;
+    botones[0].classList.toggle('inactiva', pista.scrollLeft < 4);
+    botones[1].classList.toggle('inactiva', pista.scrollLeft + pista.clientWidth >= pista.scrollWidth - 4);
+  }
+  botones.forEach(function (b) {
+    b.addEventListener('click', function () {
+      pista.scrollBy({ left: paso() * Number(b.dataset.dir), behavior: 'smooth' });
+    });
+  });
+  pista.addEventListener('scroll', estado, { passive: true });
+  window.addEventListener('resize', estado);
+  estado();
+})();
+</script>
+
+</body>
+</html>
