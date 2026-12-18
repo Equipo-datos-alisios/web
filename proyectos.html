@@ -3,7 +3,7 @@
   ============================================================
   DATOS ALISIOS · página de proyectos
   Cada proyecto es un bloque <article>. Las imágenes se llaman
-  img/proyecto-3.jpg, img/proyecto-4.png... (el proyecto 1 lleva dos:
+  img/proyecto-2.jpg, img/proyecto-3.jpg... (el proyecto 1 lleva dos:
   proyecto-1a.jpg y proyecto-1b.jpg). El carrusel usa las miniaturas img/mini-N.jpg.
   ============================================================
 -->
@@ -70,7 +70,25 @@
     <article class="proyecto-ficha" id="proyecto-2">
       <div class="imgs">
         <figure>
-          <div class="img"><span class="img-vacia">02</span><img src="img/proyecto-2.jpg" alt="Mapa por municipios de las plazas turísticas por cada 100 habitantes en Canarias" loading="lazy" onerror="this.remove()"></div>
+          <div class="img"><span class="img-vacia">02</span><img src="img/proyecto-2.jpg" alt="Mapa de viviendas turísticas por cada 100 viviendas por sección censal en Tenerife" loading="lazy" onerror="this.remove()"></div>
+          <figcaption>Viviendas turísticas por cada 100 viviendas, por sección censal (mayo de 2026)</figcaption>
+        </figure>
+      </div>
+      <div class="proyecto-ficha-texto">
+        <div class="tipo">Turismo</div>
+        <h2>El peso de la vivienda turística en Tenerife</h2>
+        <div class="descripcion">
+          <p>Al bajar a escala de sección censal, el mapa muestra qué parte del parque de viviendas de Tenerife se ofrece como alojamiento turístico. Los valores más altos se concentran en la costa sur (Costa Adeje, Los Cristianos, Santiago del Teide), pero no solo ahí: de las 21 secciones donde al menos 1 de cada 10 viviendas es turística, 5 están en el norte. Datos del INE (estadística experimental, mayo de 2026) y Censo 2021; mide la oferta anunciada en plataformas, no la ocupación ni la situación legal.</p>
+        </div>
+        <div class="herramientas">Python · ISTAC</div>
+      </div>
+    </article>
+
+    <!-- Proyecto 3 -->
+    <article class="proyecto-ficha" id="proyecto-3">
+      <div class="imgs">
+        <figure>
+          <div class="img"><span class="img-vacia">03</span><img src="img/proyecto-3.jpg" alt="Mapa por municipios de las plazas turísticas por cada 100 habitantes en Canarias" loading="lazy" onerror="this.remove()"></div>
           <figcaption>Plazas turísticas por cada 100 habitantes, por municipio (media de 2025)</figcaption>
         </figure>
       </div>
@@ -84,9 +102,9 @@
       </div>
     </article>
 
-    <!-- Proyecto 3 -->
-    <article class="proyecto-ficha" id="proyecto-3">
-      <div class="img"><span class="img-vacia">03</span><img src="img/proyecto-3.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+    <!-- Proyecto 4 -->
+    <article class="proyecto-ficha" id="proyecto-4">
+      <div class="img"><span class="img-vacia">04</span><img src="img/proyecto-4.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
       <div class="proyecto-ficha-texto">
         <div class="tipo">Estadística oficial</div>
         <h2>Cuadro de mando de la Encuesta de Condiciones de Vida</h2>
@@ -100,9 +118,9 @@
       </div>
     </article>
 
-    <!-- Proyecto 4 -->
-    <article class="proyecto-ficha" id="proyecto-4">
-      <div class="img"><span class="img-vacia">04</span><img src="img/proyecto-4.png" alt="" loading="lazy" onerror="this.remove()"></div>
+    <!-- Proyecto 5 -->
+    <article class="proyecto-ficha" id="proyecto-5">
+      <div class="img"><span class="img-vacia">05</span><img src="img/proyecto-5.png" alt="" loading="lazy" onerror="this.remove()"></div>
       <div class="proyecto-ficha-texto">
         <div class="tipo">ONG Humanitaria</div>
         <h2>Evolución de grupo armado en el Sahel</h2>
@@ -113,9 +131,9 @@
       </div>
     </article>
 
-    <!-- Proyecto 5 -->
-    <article class="proyecto-ficha" id="proyecto-5">
-      <div class="img"><span class="img-vacia">05</span><img src="img/proyecto-5.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+    <!-- Proyecto 6 -->
+    <article class="proyecto-ficha" id="proyecto-6">
+      <div class="img"><span class="img-vacia">06</span><img src="img/proyecto-6.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
       <div class="proyecto-ficha-texto">
         <div class="tipo">ONG · Prototipo</div>
         <h2>SAR Med: información compartida casi en tiempo real entre ONG de rescate</h2>
@@ -136,6 +154,99 @@
     <a href="privacidad.html">Política de privacidad</a>
   </nav>
 </footer>
+
+<div class="visor" id="visor" role="dialog" aria-modal="true" aria-label="Imagen del proyecto" hidden>
+  <div class="visor-caja">
+    <button class="visor-cerrar" type="button" aria-label="Cerrar">×</button>
+    <figure class="visor-fig">
+      <button class="visor-flecha ant" type="button" aria-label="Imagen anterior">‹</button>
+      <img src="" alt="">
+      <button class="visor-flecha sig" type="button" aria-label="Imagen siguiente">›</button>
+      <figcaption></figcaption>
+    </figure>
+    <div class="visor-puntos"></div>
+    <div class="visor-texto"></div>
+  </div>
+</div>
+<script>
+(function () {
+  var visor = document.getElementById('visor');
+  if (!visor) return;
+  var caja = visor.querySelector('.visor-caja');
+  var img = visor.querySelector('.visor-fig img');
+  var pie = visor.querySelector('figcaption');
+  var ant = visor.querySelector('.ant'), sig = visor.querySelector('.sig');
+  var puntos = visor.querySelector('.visor-puntos');
+  var texto = visor.querySelector('.visor-texto');
+  var cerrar = visor.querySelector('.visor-cerrar');
+  var fichas = [], actual = null, indice = 0, origen = null;
+
+  function mostrar(i) {
+    indice = i;
+    var d = actual.imagenes[i];
+    img.src = d.src; img.alt = d.alt;
+    pie.textContent = d.pie; pie.hidden = !d.pie;
+    var varias = actual.imagenes.length > 1;
+    ant.hidden = sig.hidden = !varias;
+    puntos.hidden = !varias;
+    Array.prototype.forEach.call(puntos.children, function (p, k) {
+      if (k === i) p.setAttribute('aria-current', 'true'); else p.removeAttribute('aria-current');
+    });
+  }
+  function abrir(ficha, i, desde) {
+    actual = ficha; origen = desde;
+    puntos.innerHTML = '';
+    ficha.imagenes.forEach(function (d, k) {
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = 'visor-punto'; b.setAttribute('aria-label', 'Ver imagen ' + (k + 1));
+      b.addEventListener('click', function () { mostrar(k); });
+      puntos.appendChild(b);
+    });
+    texto.innerHTML = ficha.texto;
+    visor.hidden = false; visor.classList.add('abierto');
+    document.body.style.overflow = 'hidden';
+    visor.scrollTop = 0;
+    mostrar(i);
+    cerrar.focus();
+  }
+  function cerrarVisor() {
+    visor.classList.remove('abierto'); visor.hidden = true;
+    document.body.style.overflow = '';
+    img.removeAttribute('src');
+    if (origen && origen.focus) origen.focus();
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('.proyecto-ficha'), function (art) {
+    var imgs = art.querySelectorAll('.img img');
+    if (!imgs.length) return;
+    var ficha = { imagenes: [], texto: '' };
+    Array.prototype.forEach.call(imgs, function (im) {
+      var fig = im.closest('figure');
+      var c = fig ? fig.querySelector('figcaption') : null;
+      ficha.imagenes.push({ src: im.getAttribute('src'), alt: im.getAttribute('alt') || '', pie: c ? c.textContent : '' });
+    });
+    var t = art.querySelector('.proyecto-ficha-texto');
+    ficha.texto = t ? t.innerHTML : '';
+    fichas.push(ficha);
+    Array.prototype.forEach.call(imgs, function (im, k) {
+      var cont = im.closest('.img');
+      cont.setAttribute('role', 'button'); cont.setAttribute('tabindex', '0');
+      cont.setAttribute('aria-label', 'Ampliar imagen');
+      cont.addEventListener('click', function () { abrir(ficha, k, cont); });
+      cont.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); abrir(ficha, k, cont); } });
+    });
+  });
+  cerrar.addEventListener('click', cerrarVisor);
+  visor.addEventListener('click', function (e) { if (!caja.contains(e.target)) cerrarVisor(); });
+  ant.addEventListener('click', function () { mostrar((indice - 1 + actual.imagenes.length) % actual.imagenes.length); });
+  sig.addEventListener('click', function () { mostrar((indice + 1) % actual.imagenes.length); });
+  document.addEventListener('keydown', function (e) {
+    if (visor.hidden) return;
+    if (e.key === 'Escape') cerrarVisor();
+    else if (e.key === 'ArrowLeft' && actual.imagenes.length > 1) ant.click();
+    else if (e.key === 'ArrowRight' && actual.imagenes.length > 1) sig.click();
+  });
+})();
+</script>
 
 </body>
 </html>

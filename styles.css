@@ -259,3 +259,26 @@ section[id] { scroll-margin-top: 16px; }
 @media (max-width: 760px) { .seccion-cuerpo, .lema-nosotros { grid-column: auto; } }
 
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Visor de imágenes de la página de proyectos */
+.proyecto-ficha .img:has(img) { cursor: zoom-in; }
+.visor { position: fixed; inset: 0; z-index: 100; background: rgba(17, 31, 51, .86); overflow-y: auto; padding: 24px 16px; display: none; }
+.visor.abierto { display: block; }
+.visor-caja { position: relative; max-width: 1100px; margin: 0 auto; background: #fff; border-radius: 12px; padding: 16px 16px 28px; }
+.visor-cerrar { position: absolute; top: 10px; right: 10px; width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line); background: #fff; color: var(--ink); font-size: 22px; line-height: 1; cursor: pointer; z-index: 2; }
+.visor-cerrar:hover, .visor-flecha:hover { border-color: var(--ink); }
+.visor-fig { margin: 0; text-align: center; position: relative; }
+.visor-fig img { max-width: 100%; max-height: 72vh; width: auto; height: auto; display: inline-block; border-radius: 8px; }
+.visor-fig figcaption { font-size: 14px; color: var(--muted); margin-top: 8px; }
+.visor-flecha { position: absolute; top: 40%; width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--line); background: rgba(255,255,255,.92); color: var(--ink); font-size: 22px; cursor: pointer; }
+.visor-flecha.ant { left: 6px; } .visor-flecha.sig { right: 6px; }
+.visor-flecha[hidden] { display: none; }
+.visor-puntos { display: flex; justify-content: center; gap: 8px; margin-top: 10px; }
+.visor-punto { width: 12px; height: 12px; border-radius: 50%; border: 1px solid var(--ink); background: #fff; padding: 0; cursor: pointer; }
+.visor-punto[aria-current="true"] { background: var(--ink); }
+.visor-texto { max-width: 820px; margin: 22px auto 0; }
+.visor-texto .tipo { font-size: 14px; font-weight: 600; color: var(--teal-text); margin-bottom: 4px; }
+.visor-texto h2 { font-size: 24px; margin: 0 0 10px; }
+.visor-texto .descripcion p { margin: 0 0 10px; }
+.visor-texto .herramientas:empty { display: none; }
+@media (max-width: 640px) { .visor { padding: 10px 8px; } .visor-caja { padding: 10px 10px 22px; } .visor-fig img { max-height: 55vh; } }
