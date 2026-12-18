@@ -168,7 +168,7 @@ section[id] { scroll-margin-top: 16px; }
 .proyecto-ficha-texto { display: flex; flex-direction: column; gap: 10px; }
 .proyecto-ficha .tipo { font-size: 14px; font-weight: 600; color: var(--teal-text); }
 .proyecto-ficha h2 { font-size: var(--h3); line-height: 1.25; }
-.proyecto-ficha .descripcion { display: flex; flex-direction: column; gap: 12px; color: var(--muted); }
+.proyecto-ficha .descripcion { display: flex; flex-direction: column; gap: 12px; color: var(--muted); text-align: justify; hyphens: auto; }
 .proyecto-ficha .descripcion ul { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 10px; }
 .proyecto-ficha .descripcion strong { color: var(--ink); font-weight: 600; }
 .proyecto-ficha .herramientas:empty { display: none; }
@@ -279,6 +279,6 @@ section[id] { scroll-margin-top: 16px; }
 .visor-texto { max-width: 820px; margin: 22px auto 0; }
 .visor-texto .tipo { font-size: 14px; font-weight: 600; color: var(--teal-text); margin-bottom: 4px; }
 .visor-texto h2 { font-size: 24px; margin: 0 0 10px; }
-.visor-texto .descripcion p { margin: 0 0 10px; }
+.visor-texto .descripcion p { margin: 0 0 10px; text-align: justify; hyphens: auto; }
 .visor-texto .herramientas:empty { display: none; }
 @media (max-width: 640px) { .visor { padding: 10px 8px; } .visor-caja { padding: 10px 10px 22px; } .visor-fig img { max-height: 55vh; } }
