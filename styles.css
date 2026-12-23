@@ -282,3 +282,6 @@ section[id] { scroll-margin-top: 16px; }
 .visor-texto .descripcion p { margin: 0 0 10px; text-align: justify; hyphens: auto; }
 .visor-texto .herramientas:empty { display: none; }
 @media (max-width: 640px) { .visor { padding: 10px 8px; } .visor-caja { padding: 10px 10px 22px; } .visor-fig img { max-height: 55vh; } }
+
+/* Móvil: sin menú de navegación en la cabecera (queda solo el logo) */
+@media (max-width: 640px) { .cabecera .menu { display: none; } }
